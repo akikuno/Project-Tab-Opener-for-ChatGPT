@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Project Tab Opener for ChatGPT",
-  "version": "1.3.1",
-  "description": "ChatGPTのサイドバーにあるプロジェクトや会話をCtrl＋クリックや中クリックで別タブに開く非公式の拡張機能です。",
+  "version": "1.4.0",
+  "description": "ChatGPTの左上のタイトルやサイドバーからプロジェクトや会話を別タブに開く非公式の拡張機能です。",
   "background": {
     "service_worker": "worker.js"
   },

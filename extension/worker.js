@@ -58,7 +58,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
   const fallback=!path && typeof target?.title==='string' && target.title.trim().length>0 && target.title.length<=512 && typeof target.group==='string' && target.group.length<=512;
   const dest=safe(path)?path:fallback?'/':null;
   const row={id,at:Date.now(),event:pick(trace.event,['ENTER','CLICK','MIDDLE'],'CLICK'),active:active===true,
-    path:dest,source:pick(info.source,['React','DOM','none'],'none'),depth:Number.isInteger(info.depth)?Math.max(0,Math.min(24,info.depth)):0,hint:info.hint===true,
+    path:dest,source:pick(info.source,['React','DOM','HEADER_URL','none'],'none'),depth:Number.isInteger(info.depth)?Math.max(0,Math.min(24,info.depth)):0,hint:info.hint===true,
     reason:pick(info.reason,['CURRENT_REJECTED','NO_NAME_ID_MATCH','NO_ID','NO_REACT','RESOLVER_ERROR'],trace.info?'':'NO_BRIDGE'),
     error:pick(msg?.skip,['NO_TARGET','OTHER_LINK','TARGET_ERROR'],dest?'':'INVALID_PATH')};
   update(logs=>[row,...logs]);

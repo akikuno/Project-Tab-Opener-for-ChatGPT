@@ -1,6 +1,7 @@
 # Project Tab Opener for ChatGPT
 
 ChatGPTのプロジェクトや会話を別タブで開く非公式のChrome拡張機能です。Ctrl＋クリック、中クリック、Ctrl＋Enterに対応します。Shiftを加えると新しいタブへ移動します。
+プロジェクト内の会話では左上のタイトルにフォーカスしてCtrl＋Enter、またはCtrl＋クリックで所属プロジェクトのトップを開けます。入力欄にフォーカス中はショートカットを奪いません。診断ログのHEADER_URLが目印です。
 
 ## 配布と更新
 

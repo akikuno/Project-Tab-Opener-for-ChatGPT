@@ -42,6 +42,23 @@ const path=require('node:path');
     return img.decode();
   },image.toString('base64'));
   await page.screenshot({path:'dist/screenshot.png'});
+  const source='https://chatgpt.com'+project.replace('/project','-sample')+chat;
+  await page.route(source,route=>route.fulfill({contentType:'text/html',body:'<title>Sample title</title><main><header><button aria-haspopup="menu">Sample title</button><button>Share</button></header><textarea></textarea></main>'}));
+  await page.goto(source);
+  const title=page.getByText('Sample title',{exact:true}).filter({visible:true});
+  for(const act of [()=>title.press('Control+Enter'),()=>title.click({modifiers:['Control']}),async()=>{await title.evaluate(el=>el.blur());await title.hover();await page.keyboard.press('Control+Enter')}]) {
+    const next=browser.waitForEvent('page',{timeout:8000});
+    await act();
+    const tab=await next;
+    await tab.waitForURL('https://chatgpt.com'+project.replace('/project','-sample/project'),{timeout:8000});
+    assert.equal(page.url(),source);
+  }
+  const count=browser.pages().length;
+  await page.locator('textarea').press('Control+Enter');
+  await page.getByText('Share').press('Control+Enter');
+  await title.click();
+  assert.equal(browser.pages().length,count);
+  console.log('Header URL, Ctrl+Enter, hover and Ctrl+click passed; composer and normal click preserved.');
   console.log('Chromium fixture passed: middle-click, Ctrl+click, source tab preserved, matching project URL in popup.');
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

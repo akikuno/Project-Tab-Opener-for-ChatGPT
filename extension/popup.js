@@ -4,7 +4,7 @@ const kind=p=>!p?'PENDING':p==='/'?'HOME':p.includes('/c/')?'CHAT':p.endsWith('/
 const equal=r=>!!r.path && r.path.replace(/\/$/,'')===r.actual?.replace(/\/$/,'');
 function share(r){
   const {event,active,source,depth,hint,reason,error,fallback,time,complete,closed}=r;
-  return JSON.stringify({version:'1.3.1',event,active,source,depth,hint,reason,error,fallback,request:kind(r.path),observed:kind(r.actual),samePath:equal(r),seconds:time,complete,closed},null,2);
+  return JSON.stringify({version:'1.4.0',event,active,source,depth,hint,reason,error,fallback,request:kind(r.path),observed:kind(r.actual),samePath:equal(r),seconds:time,complete,closed},null,2);
 }
 const url=p=>p?.startsWith('/')?'https://chatgpt.com'+p:p?'対象外または確認不可':'—';
 let logs=[],selected;
