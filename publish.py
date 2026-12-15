@@ -11,6 +11,14 @@ def submit():
         headers={'Authorization':'Bearer '+os.environ['ACCESS_TOKEN'],'Content-Type':'application/zip' if upload else 'application/json'}
         with urllib.request.urlopen(urllib.request.Request(url,data,headers),timeout=60) as response:
             return json.load(response)
+    status=request('fetchStatus')
+    published=status.get('publishedItemRevisionStatus',{}).get('state')
+    submitted=status.get('submittedItemRevisionStatus',{}).get('state')
+    print('Store API connected. Published:',published,'Submitted:',submitted)
+    if os.environ.get('CHECK_ONLY','true')!='false':
+        return
+    if published!='PUBLISHED' or submitted in ('PENDING_REVIEW','STAGED'):
+        raise RuntimeError('No active public version or review pending. No upload performed. Run again after publication.')
     package='dist/ProjectTabOpener.zip'
     with zipfile.ZipFile(package) as z:
         version=json.loads(z.read('manifest.json'))['version']
