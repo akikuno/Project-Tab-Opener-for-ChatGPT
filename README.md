@@ -16,3 +16,13 @@ mainの拡張機能・配布設定を更新すると、GitHub Actionsがテス�
 ローカル検証はbash build.shを実行し、展開したZIPをchrome://extensions/から読み込みます。ストアの自動更新対象はストアからインストールした拡張機能です。
 
 [API仕様](https://developer.chrome.com/docs/webstore/using-api/) · [サービスアカウント](https://developer.chrome.com/docs/webstore/service-accounts)
+
+### Google Cloud Shell用の初期設定スクリプト
+
+新規の専用Google Cloudプロジェクトで、setup-cloud.shを確認してCloud Shellにアップロードし、次を1回実行できます。
+
+```bash
+bash setup-cloud.sh YOUR_PROJECT_ID
+```
+
+上の手順1・2のうち、API有効化、専用サービスアカウント、専用のWorkload Identityプール、GitHubからの認証条件を作ります。既存のリソースは上書きしません。Chromeウェブストア管理画面のアカウント設定で、出力されたサービスアカウントを登録してください。この連携は同じパブリッシャーの他アイテムにも影響します。すでに別のサービスアカウントを利用中の場合は置き換えず、既存設定を確認してください。出力された2項目とストアの2つのIDを手順3で使います。認証設定の反映には数分かかる場合があります。
