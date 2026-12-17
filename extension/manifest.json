@@ -30,7 +30,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Project Tab Opener | __MSG_log__"
+    "default_title": "__MSG_productName__"
   },
   "permissions": [
     "storage"

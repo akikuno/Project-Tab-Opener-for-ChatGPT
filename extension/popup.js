@@ -1,6 +1,6 @@
 const getText=key=>chrome.i18n.getMessage(key);
 document.documentElement.lang=chrome.i18n.getUILanguage();
-document.title=getText('log');
+document.title=getText('productName');
 document.querySelector('header span').textContent=getText('log')+' '+chrome.runtime.getManifest().version;
 document.querySelectorAll('[data-msg]').forEach(node=>node.textContent=getText(node.dataset.msg));
 document.getElementById('list').setAttribute('aria-label',getText('history'));
