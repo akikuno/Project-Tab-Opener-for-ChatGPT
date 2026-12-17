@@ -1,19 +1,21 @@
-# Project Tab Opener for ChatGPT プライバシーポリシー
+# Privacy Policy for Project Tab Opener for ChatGPT
 
-2026年12月15日制定 • 開発者 akikuno
+English · [日本語](PRIVACY.ja.md) · [简体中文](PRIVACY.zh-CN.md) · [繁體中文（台灣）](PRIVACY.zh-TW.md) · [한국어](PRIVACY.ko.md)
 
-本拡張機能は、利用者がChatGPTのプロジェクトや会話を新しいタブで開くために使用する非公式のツールです。
+Effective December 15, 2026 • Developer: akikuno
 
-## 処理する情報と目的
+This unofficial extension lets you open ChatGPT projects and conversations in new tabs.
 
-- 操作したサイドバーの行に関する情報（タイトル、リンク、プロジェクトID、会話ID、画面構造）をブラウザ内で処理し、移動先を判定します。直接特定できない場合は、新しいタブで一致する行を検索するためにタイトルを一時的に利用します。
-- 動作確認のため、新しいタブのURLを約20秒間、複数回確認します。診断ログには操作時刻、操作種別、タブ番号、移動先のパス（プロジェクトIDや会話IDを含む場合があります）、判定方法、処理結果、エラー分類を記録します。会話本文、タイトル、URLのクエリやフラグメントはログに保存しません。
-- ログはChromeのセッションストレージに直近20件まで保持し、ブラウザのセッション終了時に消去されます。拡張機能の「全件削除」でも削除できます。通常のChrome閲覧履歴は別管理です。
+## What the extension processes and why
 
-## 外部送信と共有
+- To determine which page to open, the extension processes information about the sidebar item you select in your browser. This includes the title, link, project ID, conversation ID and page structure. If it cannot identify the destination directly, it temporarily uses the title to find a matching item in the new tab.
+- To check whether the page opened correctly, the extension checks the new tab’s URL several times over about 20 seconds. The diagnostic log records the time and type of action, tab number, destination path (which may include project or conversation IDs), how the destination was identified, the result and the error category. It does not record conversation text, titles, URL query strings or fragments.
+- Chrome session storage retains up to 20 of the most recent entries. They are cleared when the browser session ends. You can also remove them by selecting “Clear all” in the extension. Chrome manages your regular browsing history separately.
 
-拡張機能は、利用者が指定したページを開くためにChatGPTにアクセスします。ChatGPTでのデータの取り扱いは同サービスの規約に従います。開発者のサーバーや解析サービスにデータを送信せず、販売や広告利用も行いません。利用者がコピー操作を行うと、ID・URL・時刻を含まない診断情報をクリップボードに書き込みます。外部への共有は利用者自身の操作によります。
+## Data transmission and sharing
 
-## 権限と問い合わせ
+The extension connects to ChatGPT to open the pages you request. ChatGPT’s terms govern how that service handles data. The extension does not send data to the developer’s servers or analytics services, sell data or use it for advertising. When you choose to copy a diagnostic entry, the extension writes it to the clipboard without IDs, URLs or timestamps. You decide whether to share it with anyone else.
 
-chatgpt.comへのアクセス権限はサイドバーの操作と移動先確認に、storage権限は診断ログの一時保存に使用します。問い合わせはChromeウェブストアの本拡張機能の掲載ページに表示されるデベロッパー連絡先へお願いします。変更時はこのページでお知らせします。
+## Permissions and contact
+
+The extension uses access to chatgpt.com to handle sidebar actions and check destinations. It uses the storage permission to keep diagnostic logs temporarily. For questions, use the developer contact information on the extension’s [Chrome Web Store listing](https://chromewebstore.google.com/detail/project-tab-opener-for-ch/mgmecepkhnpnhmbpkggndphnpmifcmol). Changes will be announced on this page.

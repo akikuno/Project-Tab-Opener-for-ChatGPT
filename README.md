@@ -30,6 +30,6 @@ If ChatGPT was already open when you installed the extension, reload the page. W
 
 ## Privacy
 
-The extension runs only on chatgpt.com and sends no data to the developer. It keeps the results of your last 20 actions for the current Chrome session. The diagnostic log excludes conversation titles and messages. Click the extension icon to view the log or select **全件削除** (Clear all) to delete it.
+The extension runs only on chatgpt.com and sends no data to the developer. It keeps the results of your last 20 actions for the current Chrome session. The diagnostic log excludes conversation titles and messages. Click the extension icon to view the log or select **Clear all** (全件削除) to delete it.
 
-[Privacy policy](https://gist.github.com/akikuno/0c4f1801d132ccc70111860720d34989)
+[Privacy policy](PRIVACY.md)
