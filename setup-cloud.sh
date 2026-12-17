@@ -7,7 +7,7 @@ number="$(gcloud projects describe "$project" --format='value(projectNumber)')"
 pool=project-tab-opener
 sa="pto-store@$project.iam.gserviceaccount.com"
 resource="projects/$number/locations/global/workloadIdentityPools/$pool"
-condition="assertion.repository_id == '1497108615' && assertion.repository_owner_id == '15861316' && assertion.ref == 'refs/heads/main' && assertion.workflow_ref == 'akikuno/project-tab-opener/.github/workflows/store.yml@refs/heads/main'"
+condition="assertion.repository_id == '1497108615' && assertion.repository_owner_id == '15861316' && assertion.ref == 'refs/heads/main' && assertion.workflow_ref == 'akikuno/Project-Tab-Opener-for-ChatGPT/.github/workflows/store.yml@refs/heads/main'"
 gcloud services enable chromewebstore.googleapis.com iamcredentials.googleapis.com sts.googleapis.com iam.googleapis.com --project="$project"
 gcloud iam service-accounts create pto-store --display-name="Project Tab Opener publisher" --project="$project"
 gcloud iam workload-identity-pools create "$pool" --location=global --project="$project"
