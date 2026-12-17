@@ -61,9 +61,9 @@
     e.stopImmediatePropagation();
     try {
       chrome.runtime.sendMessage({path,target,active:e.shiftKey,trace}).then(ok=>{
-        if (!ok) globalThis.ptoNotice('タブを開けませんでした。ページを再読み込みしてください。');
-      }).catch(()=>globalThis.ptoNotice('拡張機能の更新後はページを再読み込みしてください。'));
-    } catch { globalThis.ptoNotice('ページを再読み込みしてください。'); }
+        if (!ok) globalThis.ptoNotice(chrome.i18n.getMessage('openFail'));
+      }).catch(()=>globalThis.ptoNotice(chrome.i18n.getMessage('updated')));
+    } catch { globalThis.ptoNotice(chrome.i18n.getMessage('reloadPage')); }
   }
   window.addEventListener('keydown',handle,true);
   window.addEventListener('click',handle,true);

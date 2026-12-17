@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Project Tab Opener for ChatGPT",
-  "version": "1.4.0",
-  "description": "ChatGPTの左上のタイトルやサイドバーからプロジェクトや会話を別タブに開く非公式の拡張機能です。",
+  "name": "__MSG_productName__",
+  "version": "1.5.0",
+  "description": "__MSG_summary__",
   "background": {
     "service_worker": "worker.js"
   },
@@ -30,7 +30,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Project Tab Opener｜診断ログ"
+    "default_title": "Project Tab Opener | __MSG_log__"
   },
   "permissions": [
     "storage"
@@ -40,5 +40,6 @@
   ],
   "icons": {
     "128": "icon.png"
-  }
+  },
+  "default_locale": "en"
 }

@@ -69,7 +69,7 @@
       if(elapsed>15000) {
         stop();
         report(matches.length>1?'DUPLICATE':matches.length?'GROUP_MISMATCH':'NOT_FOUND');
-        globalThis.ptoNotice(matches.length>1?'同名の会話が複数あります。目的の会話を選択してください。':'会話を自動で開けませんでした。このタブでプロジェクトを展開し、会話を選択してください。');
+        globalThis.ptoNotice(matches.length>1?chrome.i18n.getMessage('duplicates'):chrome.i18n.getMessage('manualOpen'));
         return;
       }
       if(!matches.length && group && !expanded && elapsed>1200) {
@@ -90,7 +90,7 @@
       if(node.closest('[aria-expanded=true]')) {
         stop();
         report('EXPANDED');
-        globalThis.ptoNotice('「'+title+'」を展開済みです。配下の会話を選択してください。');
+        globalThis.ptoNotice(chrome.i18n.getMessage('chooseChat',title));
         return;
       }
       stop();
@@ -98,7 +98,7 @@
       dest.focus?.({preventScroll:true});
       report('ROW_CLICKED');
       node.click();
-      setTimeout(()=>{if(location.href===initial && !/\/c\//.test(initial)) globalThis.ptoNotice('「'+title+'」の会話が表示されない場合は、左の一覧から選択してください。')},3000);
+      setTimeout(()=>{if(location.href===initial && !/\/c\//.test(initial)) globalThis.ptoNotice(chrome.i18n.getMessage('missingChat',title))},3000);
     },300);
   });
 })();

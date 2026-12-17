@@ -13,7 +13,7 @@ for(const count of [0,1,2]){
  const ctx={document,location:{href:'https://chatgpt.com/c/123'},Date:{now:()=>now},NodeFilter:{SHOW_TEXT:4},
   getComputedStyle:()=>({visibility:'visible'}),window:{addEventListener(){}},ptoNotice:()=>notices++,
   setInterval:f=>timer=f,clearInterval:()=>timer=null,setTimeout:()=>{},
-  chrome:{runtime:{id:'x',onMessage:{addListener:f=>handler=f}}}};
+  chrome:{i18n:{getMessage:key=>key},runtime:{id:'x',onMessage:{addListener:f=>handler=f}}}};
  vm.runInNewContext(fs.readFileSync(__dirname+'/fallback.js','utf8'),ctx);
  if(count)assert.equal(ctx.ptoTarget(nodes[0],root).title,title);
  handler({ptoFind:{title,group:''}},{id:'x'},ok=>assert.ok(ok));

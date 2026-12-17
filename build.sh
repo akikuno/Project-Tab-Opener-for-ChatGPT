@@ -13,6 +13,10 @@ with zipfile.ZipFile('dist/ProjectTabOpener.zip','w',zipfile.ZIP_DEFLATED) as z:
     z.writestr('manifest.json',json.dumps(m,ensure_ascii=False,indent=2))
     for name in ('icon.png','popup.html','popup.js','worker.js','resolve.js','fallback.js','click.js'):
         z.write(root/name,name)
+    for file in sorted(root.glob('_locales/*/messages.json')):
+        z.write(file,file.relative_to(root))
 print('Chrome package',m['version'])
 PY
 cp extension/icon.png store/tile.png store/listing.md dist/
+cp -r store/listings dist/
+

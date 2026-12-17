@@ -16,9 +16,9 @@ const flush=async()=>{for(let i=0;i<9;i++)await new Promise(setImmediate)};
  assert.equal(store.logs[0].actual,'/');
  assert.equal(store.logs[0].time,20);
  assert.ok(!JSON.stringify(store).includes('private'));
- const popup=get('popup.js').split('const url=')[0];
+ const popup=get('popup.js').match(/const kind=[^]*?(?=const url=)/)[0];
  for(const [i,r] of store.logs.entries()){
-   const out=vm.runInNewContext(popup+';share(r)',{r});
+   const out=vm.runInNewContext(popup+';share(r)',{r,chrome:{runtime:{getManifest:()=>({version:'1.5.0'})}}});
    assert.equal(JSON.parse(out).samePath,i===1);
    assert.ok(!out.includes('secret')&&!out.includes('https:')&&!out.includes(r.id));
  }

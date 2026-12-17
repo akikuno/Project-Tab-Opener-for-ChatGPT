@@ -1,0 +1,14 @@
+Keep your current ChatGPT conversation open while you look up another chat or project. Open several tabs from the sidebar, then switch between them when you’re ready.
+
+• Ctrl-click or middle-click a project or conversation to open it in a background tab.
+• To use the keyboard, focus the item and press Ctrl+Enter.
+• Hold Shift as well to switch to the new tab immediately.
+• In a project conversation, Ctrl-click the title in the upper left to open the project home page.
+• On Mac, use Command instead of Ctrl.
+
+Regular clicks still work as usual. The extension leaves shortcuts alone while you type in a message field.
+
+Privacy
+The extension runs only on chatgpt.com. No ads, analytics or data sent to the developer. The last 20 diagnostic entries stay in your browser for the current session. You can clear them at any time.
+
+If the layout changes or a link is unavailable, you may need to select the conversation manually in the new tab.
