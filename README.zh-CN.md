@@ -6,6 +6,8 @@
 
 在网页版 [ChatGPT](https://chatgpt.com/) 中，无需离开当前对话，就能在新标签页中打开其他对话或项目。
 
+![按住 Ctrl 并单击，在新标签页打开对话](docs/screenshots/screenshot-zh-CN.png)
+
 ## 使用方法
 
 按住 Ctrl 并点击侧边栏中的项目名称或对话标题。当前标签页会保持打开，你可以连续打开多个对话。

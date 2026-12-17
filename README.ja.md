@@ -6,6 +6,8 @@
 
 Web版ChatGPTで、今の会話を開いたまま、別の会話やプロジェクトを新しいタブで開けるChrome拡張機能です。
 
+![Ctrl＋クリックで別の会話を新しいタブに開く](docs/screenshots/screenshot-ja.png)
+
 ## 使い方
 
 [ChatGPT](https://chatgpt.com/)のサイドバーで、開きたいプロジェクト名や会話のタイトルを **Ctrl＋クリック** します。今のタブにとどまるので、複数の会話を続けて開けます。

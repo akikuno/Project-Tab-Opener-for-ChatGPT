@@ -6,6 +6,8 @@
 
 使用網頁版 [ChatGPT](https://chatgpt.com/) 時，你可以保留目前的對話，同時在新分頁開啟其他對話或專案。
 
+![按住 Ctrl 並點選，在新分頁開啟對話](docs/screenshots/screenshot-zh-TW.png)
+
 ## 使用方式
 
 按住 Ctrl，點選側邊欄的專案名稱或對話標題。畫面會停留在目前的分頁，方便你連續開啟多個對話。

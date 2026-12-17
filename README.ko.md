@@ -6,6 +6,8 @@
 
 [ChatGPT 웹 버전](https://chatgpt.com/)에서 현재 대화를 그대로 두고 다른 대화나 프로젝트를 새 탭으로 열 수 있는 Chrome 확장 프로그램입니다.
 
+![Ctrl 키를 누른 채 클릭해 새 탭에서 대화 열기](docs/screenshots/screenshot-ko.png)
+
 ## 사용 방법
 
 Ctrl 키를 누른 채 사이드바에서 프로젝트 이름이나 대화 제목을 클릭하세요. 현재 탭에 머무르면서 여러 대화를 연달아 열 수 있습니다.

@@ -6,6 +6,8 @@ English · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁�
 
 Open a [ChatGPT](https://chatgpt.com/) project or conversation in a new Chrome tab without leaving your current chat.
 
+![Ctrl-click to open a chat in a new tab](docs/screenshots/screenshot-en.png)
+
 ## How to use it
 
 Ctrl-click a project name or conversation title in the sidebar. Your current tab stays active, so you can open several chats in a row.
