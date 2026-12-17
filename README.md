@@ -1,33 +1,33 @@
 # Project Tab Opener for ChatGPT
 
-Web版ChatGPTで、今の会話を開いたまま、別の会話やプロジェクトを新しいタブで開けるChrome拡張機能です。
+English · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文（台灣）](README.zh-TW.md) · [한국어](README.ko.md)
 
-## 使い方
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/project-tab-opener-for-ch/mgmecepkhnpnhmbpkggndphnpmifcmol)
 
-[ChatGPT](https://chatgpt.com/)のサイドバーで、開きたいプロジェクト名や会話のタイトルを **Ctrl＋クリック** します。今のタブにとどまるので、複数の会話を続けて開けます。
+Open a [ChatGPT](https://chatgpt.com/) project or conversation in a new Chrome tab without leaving your current chat.
 
-| 操作 | 今のタブにとどまる | 新しいタブに切り替える |
+## How to use it
+
+Ctrl-click a project name or conversation title in the sidebar. Your current tab stays active, so you can open several chats in a row.
+
+| Input | Open in the background | Open and switch to the new tab |
 | --- | --- | --- |
-| マウス | Ctrl＋クリック | Ctrl＋Shift＋クリック |
-| マウスホイール | ホイールを押す | Shiftを押しながらホイールを押す |
-| キーボード | Ctrl＋Enter | Ctrl＋Shift＋Enter |
+| Mouse | Ctrl + click | Ctrl + Shift + click |
+| Middle button | Middle-click | Shift + middle-click |
+| Keyboard | Ctrl + Enter | Ctrl + Shift + Enter |
 
-MacではCtrlの代わりに⌘（Command）を使います。キーボードで操作するときは、Tabキーで開きたい項目にフォーカスを合わせてください。メッセージの入力中はショートカットが無効になります。
+On Mac, use ⌘ (Command) instead of Ctrl. To use the keyboard, press Tab until the item you want has focus. The extension leaves keyboard shortcuts alone while you’re typing in a text field.
 
-### 会話からプロジェクトのトップを開く
+## Open the project from a conversation
 
-プロジェクト内の会話を開いているときは、画面左上のタイトルを **Ctrl＋クリック** すると、そのプロジェクトのトップが別タブで開きます。タイトルにフォーカスを合わせてCtrl＋Enterを押しても開けます。
+In a conversation that belongs to a project, Ctrl-click the title in the upper left to open the project home page in a new tab. You can also focus the title and press Ctrl + Enter.
 
-## 目的のページが開かないとき
+## If the wrong page opens
 
-拡張機能を追加する前からChatGPTを開いていた場合は、ページを再読み込みしてください。
+If ChatGPT was already open when you installed the extension, reload the page. When the extension can’t find a direct link, it looks for the same title in the new tab’s sidebar. If the page doesn’t open automatically, select it there.
 
-移動先のリンクが見つからない場合、拡張機能は新しいタブのサイドバーで同じタイトルを探します。自動で開かないときは、サイドバーから目的の項目を選んでください。
+## Privacy
 
-## プライバシー
+The extension runs only on chatgpt.com and sends no data to the developer. It keeps the results of your last 20 actions for the current Chrome session. The diagnostic log excludes conversation titles and messages. Click the extension icon to view the log or select **全件削除** (Clear all) to delete it.
 
-拡張機能はchatgpt.comでのみ動作します。開発者へのデータ送信はありません。
-
-直近20件の操作結果を、Chromeのセッション中だけ診断ログに保存します。会話のタイトルや本文は記録しません。拡張機能のアイコンをクリックするとログを確認でき、「全件削除」で消去できます。
-
-[プライバシーポリシー](https://gist.github.com/akikuno/0c4f1801d132ccc70111860720d34989)
+[Privacy policy](https://gist.github.com/akikuno/0c4f1801d132ccc70111860720d34989)
