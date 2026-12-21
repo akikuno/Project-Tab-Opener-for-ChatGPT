@@ -1,0 +1,188 @@
+{
+  "productName": {
+    "message": "Project Tab Opener for ChatGPT"
+  },
+  "summary": {
+    "message": "从 ChatGPT 侧边栏在新标签页中打开项目或对话，也可以通过对话左上角的标题打开所属项目。"
+  },
+  "log": {
+    "message": "诊断日志"
+  },
+  "history": {
+    "message": "操作记录"
+  },
+  "requestUrl": {
+    "message": "请求类型"
+  },
+  "actualUrl": {
+    "message": "目标类型"
+  },
+  "copyLog": {
+    "message": "复制此条并隐藏 ID"
+  },
+  "clearLog": {
+    "message": "全部删除"
+  },
+  "note": {
+    "message": "仅保存本次会话的最近20次操作。不记录标题、正文、网址或项目 ID。"
+  },
+  "openFail": {
+    "message": "无法打开标签页。请刷新页面。"
+  },
+  "updated": {
+    "message": "更新扩展程序后，请刷新页面。"
+  },
+  "reloadPage": {
+    "message": "请刷新页面。"
+  },
+  "duplicates": {
+    "message": "有多个同名对话，请选择目标对话。"
+  },
+  "manualOpen": {
+    "message": "请在此标签页展开项目并选择对话。"
+  },
+  "chooseChat": {
+    "message": "请在“$value$”下选择对话。",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "missingChat": {
+    "message": "如果未显示“$value$”的对话，请从侧边栏选择。",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyLog": {
+    "message": "暂无记录"
+  },
+  "howTo": {
+    "message": "刷新 ChatGPT 后，按住 Ctrl 并单击侧边栏中的项目。"
+  },
+  "foundProject": {
+    "message": "已找到项目 ID"
+  },
+  "foundChat": {
+    "message": "已找到对话 ID"
+  },
+  "failed": {
+    "message": "操作失败"
+  },
+  "searchTitle": {
+    "message": "按标题查找"
+  },
+  "unknownUrl": {
+    "message": "无法确认"
+  },
+  "closedTab": {
+    "message": "已停止跟踪标签页。"
+  },
+  "unknownDest": {
+    "message": "无法确认目标页面。"
+  },
+  "matched": {
+    "message": "网址一致。"
+  },
+  "mismatch": {
+    "message": "网址不一致。"
+  },
+  "loading": {
+    "message": "正在检查页面…"
+  },
+  "elapsed": {
+    "message": "目标类型（约 $value$ 秒后）",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "depth": {
+    "message": "React 层级 "
+  },
+  "hint": {
+    "message": "有项目信息"
+  },
+  "latest": {
+    "message": "最新　"
+  },
+  "copied": {
+    "message": "已复制，不含 ID 和网址。"
+  },
+  "copyHint": {
+    "message": "按 Ctrl+C 复制。"
+  },
+  "NO_TARGET": {
+    "message": "无法获取标题。"
+  },
+  "OTHER_LINK": {
+    "message": "不支持此链接。"
+  },
+  "TARGET_ERROR": {
+    "message": "无法读取此项。"
+  },
+  "INVALID_PATH": {
+    "message": "不支持此网址。"
+  },
+  "CREATE_FAILED": {
+    "message": "Firefox 无法创建标签页。"
+  },
+  "NO_BRIDGE": {
+    "message": "页面无响应，请刷新。"
+  },
+  "CURRENT_REJECTED": {
+    "message": "已跳过原对话 ID。"
+  },
+  "NO_NAME_ID_MATCH": {
+    "message": "项目名称与 ID 无法匹配。"
+  },
+  "NO_ID": {
+    "message": "未找到 ID。"
+  },
+  "NO_REACT": {
+    "message": "无链接或 React 数据。"
+  },
+  "RESOLVER_ERROR": {
+    "message": "无法解析页面。"
+  },
+  "INTERRUPTED": {
+    "message": "搜索中断。"
+  },
+  "DUPLICATE": {
+    "message": "有多个同名项。"
+  },
+  "GROUP_MISMATCH": {
+    "message": "无法确定目标项。"
+  },
+  "NOT_FOUND": {
+    "message": "侧边栏中未找到。"
+  },
+  "EXPANDED": {
+    "message": "已展开。"
+  },
+  "ROW_CLICKED": {
+    "message": "已选中匹配项。"
+  },
+  "NO_RECEIVER": {
+    "message": "扩展程序在新标签页中无响应。"
+  },
+  "typePROJECT": {
+    "message": "项目"
+  },
+  "typeCHAT": {
+    "message": "聊天"
+  },
+  "typeHOME": {
+    "message": "首页"
+  },
+  "typeUNKNOWN": {
+    "message": "未知"
+  },
+  "typePENDING": {
+    "message": "检查中"
+  }
+}
