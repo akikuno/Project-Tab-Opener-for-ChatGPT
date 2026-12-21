@@ -2,15 +2,15 @@
 
 English · [日本語](PRIVACY.ja.md) · [简体中文](PRIVACY.zh-CN.md) · [繁體中文（台灣）](PRIVACY.zh-TW.md) · [한국어](PRIVACY.ko.md)
 
-Effective December 15, 2026 • Developer: akikuno
+Updated December 21, 2026 • Developer: akikuno
 
 This unofficial extension lets you open ChatGPT projects and conversations in new tabs.
 
 ## What the extension processes and why
 
 - To determine which page to open, the extension processes information about the sidebar item you select in your browser. This includes the title, link, project ID, conversation ID and page structure. If it cannot identify the destination directly, it temporarily uses the title to find a matching item in the new tab.
-- To check whether the page opened correctly, the extension checks the new tab’s URL several times over about 20 seconds. The diagnostic log records the time and type of action, tab number, destination path (which may include project or conversation IDs), how the destination was identified, the result and the error category. It does not record conversation text, titles, URL query strings or fragments.
-- Chrome session storage retains up to 20 of the most recent entries. They are cleared when the browser session ends. You can also remove them by selecting “Clear all” in the extension. Chrome manages your regular browsing history separately.
+- **Chrome / Firefox v1.5.0.4** To check whether the page opened correctly, the extension checks the new tab’s URL several times over about 20 seconds. The diagnostic log records the time and type of action, tab number, destination category and whether the paths match, how the destination was identified, the result and the error category. It does not record conversation text, titles, URLs, paths, project IDs or conversation IDs. Earlier versions may log destination paths containing these IDs.
+- Browser session storage retains up to 20 of the most recent entries. They are cleared when the browser session ends. You can also remove them by selecting “Clear all” in the extension. The browser manages your regular browsing history separately.
 
 ## Data transmission and sharing
 
