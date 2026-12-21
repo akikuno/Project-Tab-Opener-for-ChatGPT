@@ -4,11 +4,7 @@ on:
     branches: [main]
     paths: ['extension/**', 'publish.py', 'build.sh', 'store/**']
   workflow_dispatch:
-    inputs:
-      check_only:
-        description: Verify Google identity and read Store status only
-        type: boolean
-        default: true
+    # Manual dispatch reads both listing statuses only.
 permissions:
   contents: read
 concurrency:
@@ -82,7 +78,7 @@ jobs:
         run: echo 'Packaging only. Complete the first Store listing and configure CWS variables before enabling submission.' >> "$GITHUB_STEP_SUMMARY"
   submit:
     needs: build
-    if: github.ref == 'refs/heads/main' && (vars.CWS_ENABLED == 'true' || (github.event_name == 'workflow_dispatch' && inputs.check_only))
+    if: github.ref == 'refs/heads/main' && vars.CWS_ENABLED == 'true' && github.event_name == 'push'
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     permissions:
@@ -107,7 +103,7 @@ jobs:
           export_environment_variables: false
       - run: python3 publish.py
         env:
-          CHECK_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.check_only }}
+          CHECK_ONLY: 'false'
           ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
           PUBLISHER: ${{ vars.CWS_PUBLISHER }}
           ITEM: ${{ vars.CWS_ITEM }}
