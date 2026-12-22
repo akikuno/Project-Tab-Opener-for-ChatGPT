@@ -1,0 +1,191 @@
+{
+  "productName": {
+    "message": "Project Tab Opener for ChatGPT"
+  },
+  "summary": {
+    "message": "ChatGPT 사이드바에서 프로젝트와 대화를 새 탭으로 열거나 대화 왼쪽 상단의 제목을 클릭해 해당 프로젝트를 새 탭으로 열 수 있습니다."
+  },
+  "log": {
+    "message": "진단 로그"
+  },
+  "history": {
+    "message": "작업 기록"
+  },
+  "requestUrl": {
+    "message": "요청 유형"
+  },
+  "actualUrl": {
+    "message": "대상 유형"
+  },
+  "copyLog": {
+    "message": "ID 제외하고 복사"
+  },
+  "clearLog": {
+    "message": "모두 삭제"
+  },
+  "note": {
+    "message": "현재 세션에서 최근 20건만 저장합니다. 제목, 본문, URL 및 프로젝트 ID는 기록하지 않습니다."
+  },
+  "openFail": {
+    "message": "탭을 열지 못했습니다. 페이지를 새로고침하세요."
+  },
+  "updated": {
+    "message": "확장 프로그램을 업데이트한 후 페이지를 새로고침하세요."
+  },
+  "reloadPage": {
+    "message": "페이지를 새로고침하세요."
+  },
+  "duplicates": {
+    "message": "같은 제목의 대화가 여러 개입니다. 원하는 대화를 선택하세요."
+  },
+  "manualOpen": {
+    "message": "이 탭에서 프로젝트를 펼치고 대화를 선택하세요."
+  },
+  "chooseChat": {
+    "message": "‘$value$’ 아래에서 대화를 선택하세요.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "missingChat": {
+    "message": "‘$value$’의 대화가 보이지 않으면 사이드바에서 선택하세요.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyLog": {
+    "message": "기록 없음"
+  },
+  "howTo": {
+    "message": "ChatGPT를 새로고침한 후 Ctrl 키를 누른 채 사이드바 항목을 클릭하세요."
+  },
+  "foundProject": {
+    "message": "프로젝트 ID 확인됨"
+  },
+  "foundChat": {
+    "message": "대화 ID 확인됨"
+  },
+  "failed": {
+    "message": "작업 실패"
+  },
+  "searchTitle": {
+    "message": "제목으로 검색 중"
+  },
+  "unknownUrl": {
+    "message": "확인 불가"
+  },
+  "closedTab": {
+    "message": "탭 추적이 종료되었습니다."
+  },
+  "unknownDest": {
+    "message": "대상 페이지를 확인할 수 없습니다."
+  },
+  "matched": {
+    "message": "URL이 일치합니다."
+  },
+  "mismatch": {
+    "message": "URL이 다릅니다."
+  },
+  "loading": {
+    "message": "페이지 확인 중…"
+  },
+  "elapsed": {
+    "message": "대상 유형 (약 $value$초 후)",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "depth": {
+    "message": "React 깊이 "
+  },
+  "hint": {
+    "message": "프로젝트 정보 있음"
+  },
+  "latest": {
+    "message": "최근 · "
+  },
+  "copied": {
+    "message": "ID와 URL을 제외하고 복사했습니다."
+  },
+  "copyHint": {
+    "message": "Ctrl+C를 눌러 복사하세요."
+  },
+  "NO_TARGET": {
+    "message": "제목을 찾을 수 없습니다."
+  },
+  "OTHER_LINK": {
+    "message": "지원하지 않는 링크입니다."
+  },
+  "TARGET_ERROR": {
+    "message": "항목을 읽지 못했습니다."
+  },
+  "INVALID_PATH": {
+    "message": "지원하지 않는 URL입니다."
+  },
+  "CREATE_FAILED": {
+    "message": "Firefox에서 탭을 열지 못했습니다."
+  },
+  "NO_BRIDGE": {
+    "message": "페이지가 응답하지 않습니다. 새로고침하세요."
+  },
+  "CURRENT_REJECTED": {
+    "message": "기존 대화 ID를 건너뛰었습니다."
+  },
+  "NO_NAME_ID_MATCH": {
+    "message": "프로젝트 이름과 ID를 연결하지 못했습니다."
+  },
+  "NO_ID": {
+    "message": "ID가 없습니다."
+  },
+  "NO_REACT": {
+    "message": "링크나 React 데이터가 없습니다."
+  },
+  "RESOLVER_ERROR": {
+    "message": "페이지 분석에 실패했습니다."
+  },
+  "INTERRUPTED": {
+    "message": "검색이 중단되었습니다."
+  },
+  "DUPLICATE": {
+    "message": "같은 제목이 여러 개입니다."
+  },
+  "GROUP_MISMATCH": {
+    "message": "항목을 확인할 수 없습니다."
+  },
+  "NOT_FOUND": {
+    "message": "사이드바에 없습니다."
+  },
+  "EXPANDED": {
+    "message": "이미 펼쳐져 있습니다."
+  },
+  "ROW_CLICKED": {
+    "message": "일치하는 항목을 선택했습니다."
+  },
+  "PROJECT_REQUESTED": {
+    "message": "프로젝트로 이동을 요청했습니다."
+  },
+  "NO_RECEIVER": {
+    "message": "새 탭에서 확장 프로그램이 응답하지 않습니다."
+  },
+  "typePROJECT": {
+    "message": "프로젝트"
+  },
+  "typeCHAT": {
+    "message": "채팅"
+  },
+  "typeHOME": {
+    "message": "홈"
+  },
+  "typeUNKNOWN": {
+    "message": "알 수 없음"
+  },
+  "typePENDING": {
+    "message": "확인 중"
+  }
+}

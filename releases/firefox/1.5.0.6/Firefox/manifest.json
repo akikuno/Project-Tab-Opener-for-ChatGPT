@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_productName__",
+  "version": "1.5.0.6",
+  "description": "__MSG_summary__",
+  "background": {
+    "scripts": [
+      "worker.js",
+      "install.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "js": [
+        "resolve.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "js": [
+        "fallback.js",
+        "click.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Project Tab Opener | __MSG_log__"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "128": "icon.png"
+  },
+  "default_locale": "en",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "project-tab-opener@akikuno.github.io",
+      "update_url": "https://akikuno.github.io/firefox-install/updates.json",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; object-src 'none'; style-src 'self' 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  }
+}

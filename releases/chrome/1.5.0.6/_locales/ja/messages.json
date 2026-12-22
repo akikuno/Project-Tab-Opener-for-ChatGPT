@@ -1,0 +1,191 @@
+{
+  "productName": {
+    "message": "Project Tab Opener for ChatGPT"
+  },
+  "summary": {
+    "message": "今の会話を残したまま、ChatGPTのサイドバーからプロジェクトや会話を、左上のタイトルから所属プロジェクトを新しいタブで開けます。"
+  },
+  "log": {
+    "message": "診断ログ"
+  },
+  "history": {
+    "message": "操作履歴"
+  },
+  "requestUrl": {
+    "message": "要求の種類"
+  },
+  "actualUrl": {
+    "message": "移動先の種類"
+  },
+  "copyLog": {
+    "message": "IDを伏せて1件コピー"
+  },
+  "clearLog": {
+    "message": "全件削除"
+  },
+  "note": {
+    "message": "このセッションの直近20件のみ保存します。タイトル、本文、URL、プロジェクトIDは記録しません。"
+  },
+  "openFail": {
+    "message": "タブを開けませんでした。ページを再読み込みしてください。"
+  },
+  "updated": {
+    "message": "拡張機能の更新後はページを再読み込みしてください。"
+  },
+  "reloadPage": {
+    "message": "ページを再読み込みしてください。"
+  },
+  "duplicates": {
+    "message": "同名の会話が複数あります。目的の会話を選択してください。"
+  },
+  "manualOpen": {
+    "message": "会話を自動で開けませんでした。このタブでプロジェクトを展開し、会話を選択してください。"
+  },
+  "chooseChat": {
+    "message": "「$value$」を展開済みです。配下の会話を選択してください。",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "missingChat": {
+    "message": "「$value$」の会話が表示されない場合は、左の一覧から選択してください。",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyLog": {
+    "message": "記録がありません"
+  },
+  "howTo": {
+    "message": "ChatGPTを再読み込みし、サイドバーの文字をCtrl＋クリックしてください。"
+  },
+  "foundProject": {
+    "message": "プロジェクトID取得成功"
+  },
+  "foundChat": {
+    "message": "会話IDを取得（会話への移動）"
+  },
+  "failed": {
+    "message": "操作を処理できませんでした"
+  },
+  "searchTitle": {
+    "message": "ID未取得・タイトル検索"
+  },
+  "unknownUrl": {
+    "message": "対象外または確認不可"
+  },
+  "closedTab": {
+    "message": "タブの追跡を終了しました。"
+  },
+  "unknownDest": {
+    "message": "移動先を確認できません。"
+  },
+  "matched": {
+    "message": "要求と移動先のURLが一致しました。"
+  },
+  "mismatch": {
+    "message": "要求と移動先のURLが異なります。"
+  },
+  "loading": {
+    "message": "読み込み確認中…"
+  },
+  "elapsed": {
+    "message": "移動先の種類（約$value$秒後）",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "depth": {
+    "message": "React階層 "
+  },
+  "hint": {
+    "message": "プロジェクト情報あり"
+  },
+  "latest": {
+    "message": "最新　"
+  },
+  "copied": {
+    "message": "IDとURLを除いた診断情報をコピーしました。"
+  },
+  "copyHint": {
+    "message": "Ctrl＋Cでコピーしてください。"
+  },
+  "NO_TARGET": {
+    "message": "行のタイトルを取得できませんでした。"
+  },
+  "OTHER_LINK": {
+    "message": "対象外のリンクです。"
+  },
+  "TARGET_ERROR": {
+    "message": "行の読み取りでエラーが発生しました。"
+  },
+  "INVALID_PATH": {
+    "message": "未対応のURLです。"
+  },
+  "CREATE_FAILED": {
+    "message": "Chromeがタブを作成できませんでした。"
+  },
+  "NO_BRIDGE": {
+    "message": "画面の解析処理が応答しません。F5で再読み込みしてください。"
+  },
+  "CURRENT_REJECTED": {
+    "message": "元の会話IDと同じため採用しませんでした。"
+  },
+  "NO_NAME_ID_MATCH": {
+    "message": "プロジェクト情報はありますが、名前とIDの対応を確認できません。"
+  },
+  "NO_ID": {
+    "message": "クリックした行に対象のIDが見つかりません。"
+  },
+  "NO_REACT": {
+    "message": "リンクもReactの情報も見つかりません。"
+  },
+  "RESOLVER_ERROR": {
+    "message": "画面の解析に失敗しました。"
+  },
+  "INTERRUPTED": {
+    "message": "操作により検索を中止しました。"
+  },
+  "DUPLICATE": {
+    "message": "同名の候補が複数あります。"
+  },
+  "GROUP_MISMATCH": {
+    "message": "対象の行を確定できません。"
+  },
+  "NOT_FOUND": {
+    "message": "サイドバーに対象がありません。"
+  },
+  "EXPANDED": {
+    "message": "一覧は展開済みです。"
+  },
+  "ROW_CLICKED": {
+    "message": "一致した行をクリックしました。"
+  },
+  "PROJECT_REQUESTED": {
+    "message": "プロジェクトへの移動を要求しました。"
+  },
+  "NO_RECEIVER": {
+    "message": "新しいタブの拡張機能が応答しません。"
+  },
+  "typePROJECT": {
+    "message": "プロジェクト"
+  },
+  "typeCHAT": {
+    "message": "チャット"
+  },
+  "typeHOME": {
+    "message": "ホーム"
+  },
+  "typeUNKNOWN": {
+    "message": "不明"
+  },
+  "typePENDING": {
+    "message": "確認中"
+  }
+}

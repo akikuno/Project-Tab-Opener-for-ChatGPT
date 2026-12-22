@@ -1,0 +1,191 @@
+{
+  "productName": {
+    "message": "Project Tab Opener for ChatGPT"
+  },
+  "summary": {
+    "message": "從 ChatGPT 側邊欄在新分頁開啟專案或對話，也能從對話左上角的標題開啟所屬專案。"
+  },
+  "log": {
+    "message": "診斷紀錄"
+  },
+  "history": {
+    "message": "操作紀錄"
+  },
+  "requestUrl": {
+    "message": "請求類型"
+  },
+  "actualUrl": {
+    "message": "目標類型"
+  },
+  "copyLog": {
+    "message": "複製此筆並隱藏 ID"
+  },
+  "clearLog": {
+    "message": "全部刪除"
+  },
+  "note": {
+    "message": "僅保留此工作階段最近20次操作。不記錄標題、內文、網址或專案 ID。"
+  },
+  "openFail": {
+    "message": "無法開啟分頁，請重新載入網頁。"
+  },
+  "updated": {
+    "message": "更新擴充功能後，請重新載入網頁。"
+  },
+  "reloadPage": {
+    "message": "請重新載入網頁。"
+  },
+  "duplicates": {
+    "message": "有多個同名對話，請選取需要的對話。"
+  },
+  "manualOpen": {
+    "message": "請在此分頁展開專案並選取對話。"
+  },
+  "chooseChat": {
+    "message": "請在「$value$」下選取對話。",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "missingChat": {
+    "message": "若未顯示「$value$」的對話，請從側邊欄選取。",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyLog": {
+    "message": "尚無紀錄"
+  },
+  "howTo": {
+    "message": "重新載入 ChatGPT 後，按住 Ctrl 並點選側邊欄的項目。"
+  },
+  "foundProject": {
+    "message": "已找到專案 ID"
+  },
+  "foundChat": {
+    "message": "已找到對話 ID"
+  },
+  "failed": {
+    "message": "操作失敗"
+  },
+  "searchTitle": {
+    "message": "依標題搜尋"
+  },
+  "unknownUrl": {
+    "message": "無法確認"
+  },
+  "closedTab": {
+    "message": "已停止追蹤分頁。"
+  },
+  "unknownDest": {
+    "message": "無法確認目的網頁。"
+  },
+  "matched": {
+    "message": "網址相符。"
+  },
+  "mismatch": {
+    "message": "網址不符。"
+  },
+  "loading": {
+    "message": "正在檢查網頁…"
+  },
+  "elapsed": {
+    "message": "目標類型（約 $value$ 秒後）",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "depth": {
+    "message": "React 層級 "
+  },
+  "hint": {
+    "message": "有專案資訊"
+  },
+  "latest": {
+    "message": "最新　"
+  },
+  "copied": {
+    "message": "已複製，不含 ID 和網址。"
+  },
+  "copyHint": {
+    "message": "按 Ctrl+C 複製。"
+  },
+  "NO_TARGET": {
+    "message": "無法取得標題。"
+  },
+  "OTHER_LINK": {
+    "message": "不支援此連結。"
+  },
+  "TARGET_ERROR": {
+    "message": "無法讀取此項目。"
+  },
+  "INVALID_PATH": {
+    "message": "不支援此網址。"
+  },
+  "CREATE_FAILED": {
+    "message": "Chrome 無法建立分頁。"
+  },
+  "NO_BRIDGE": {
+    "message": "網頁沒有回應，請重新載入。"
+  },
+  "CURRENT_REJECTED": {
+    "message": "已略過原對話 ID。"
+  },
+  "NO_NAME_ID_MATCH": {
+    "message": "無法核對專案名稱與 ID。"
+  },
+  "NO_ID": {
+    "message": "找不到 ID。"
+  },
+  "NO_REACT": {
+    "message": "沒有連結或 React 資料。"
+  },
+  "RESOLVER_ERROR": {
+    "message": "無法解析網頁。"
+  },
+  "INTERRUPTED": {
+    "message": "搜尋中斷。"
+  },
+  "DUPLICATE": {
+    "message": "有多個同名項目。"
+  },
+  "GROUP_MISMATCH": {
+    "message": "無法確認項目。"
+  },
+  "NOT_FOUND": {
+    "message": "側邊欄中找不到。"
+  },
+  "EXPANDED": {
+    "message": "已展開。"
+  },
+  "ROW_CLICKED": {
+    "message": "已選取相符項目。"
+  },
+  "PROJECT_REQUESTED": {
+    "message": "已要求前往專案。"
+  },
+  "NO_RECEIVER": {
+    "message": "擴充功能在新分頁中沒有回應。"
+  },
+  "typePROJECT": {
+    "message": "專案"
+  },
+  "typeCHAT": {
+    "message": "聊天"
+  },
+  "typeHOME": {
+    "message": "首頁"
+  },
+  "typeUNKNOWN": {
+    "message": "未知"
+  },
+  "typePENDING": {
+    "message": "檢查中"
+  }
+}

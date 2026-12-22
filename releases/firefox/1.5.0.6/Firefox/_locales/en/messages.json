@@ -1,0 +1,191 @@
+{
+  "productName": {
+    "message": "Project Tab Opener for ChatGPT"
+  },
+  "summary": {
+    "message": "Open ChatGPT projects and conversations in new tabs from the sidebar, or open a project from the chat title."
+  },
+  "log": {
+    "message": "Diagnostics"
+  },
+  "history": {
+    "message": "Recent actions"
+  },
+  "requestUrl": {
+    "message": "Requested type"
+  },
+  "actualUrl": {
+    "message": "Observed type"
+  },
+  "copyLog": {
+    "message": "Copy without IDs"
+  },
+  "clearLog": {
+    "message": "Clear all"
+  },
+  "note": {
+    "message": "Last 20 actions this session. No titles, messages, paths or project IDs."
+  },
+  "openFail": {
+    "message": "Couldn’t open a tab. Reload the page."
+  },
+  "updated": {
+    "message": "Reload the page after updating the extension."
+  },
+  "reloadPage": {
+    "message": "Reload the page."
+  },
+  "duplicates": {
+    "message": "Several chats have this title. Select the one you want."
+  },
+  "manualOpen": {
+    "message": "Expand the project in this tab and select the chat."
+  },
+  "chooseChat": {
+    "message": "Select a chat under “$value$”.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "missingChat": {
+    "message": "If chats for “$value$” don’t appear, select one in the sidebar.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyLog": {
+    "message": "No activity yet"
+  },
+  "howTo": {
+    "message": "Reload ChatGPT and Ctrl-click an item in the sidebar."
+  },
+  "foundProject": {
+    "message": "Project ID found"
+  },
+  "foundChat": {
+    "message": "Chat ID found"
+  },
+  "failed": {
+    "message": "Action failed"
+  },
+  "searchTitle": {
+    "message": "Searching by title"
+  },
+  "unknownUrl": {
+    "message": "Unavailable"
+  },
+  "closedTab": {
+    "message": "Tab tracking ended."
+  },
+  "unknownDest": {
+    "message": "Couldn’t verify the destination."
+  },
+  "matched": {
+    "message": "The URLs match."
+  },
+  "mismatch": {
+    "message": "The URLs differ."
+  },
+  "loading": {
+    "message": "Checking page…"
+  },
+  "elapsed": {
+    "message": "Observed type (~$value$ s)",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "depth": {
+    "message": "React depth "
+  },
+  "hint": {
+    "message": "Project data found"
+  },
+  "latest": {
+    "message": "Latest · "
+  },
+  "copied": {
+    "message": "Copied without IDs or URLs."
+  },
+  "copyHint": {
+    "message": "Press Ctrl+C to copy."
+  },
+  "NO_TARGET": {
+    "message": "Row title unavailable."
+  },
+  "OTHER_LINK": {
+    "message": "Unsupported link."
+  },
+  "TARGET_ERROR": {
+    "message": "Couldn’t read this item."
+  },
+  "INVALID_PATH": {
+    "message": "Unsupported URL."
+  },
+  "CREATE_FAILED": {
+    "message": "Firefox couldn’t create a tab."
+  },
+  "NO_BRIDGE": {
+    "message": "Page not responding. Reload it."
+  },
+  "CURRENT_REJECTED": {
+    "message": "Skipped the original chat ID."
+  },
+  "NO_NAME_ID_MATCH": {
+    "message": "Couldn’t match the project name to its ID."
+  },
+  "NO_ID": {
+    "message": "No ID on this item."
+  },
+  "NO_REACT": {
+    "message": "No link or React data found."
+  },
+  "RESOLVER_ERROR": {
+    "message": "Couldn’t read the page."
+  },
+  "INTERRUPTED": {
+    "message": "Search interrupted."
+  },
+  "DUPLICATE": {
+    "message": "Multiple titles match."
+  },
+  "GROUP_MISMATCH": {
+    "message": "Couldn’t identify the item."
+  },
+  "NOT_FOUND": {
+    "message": "Not found in sidebar."
+  },
+  "EXPANDED": {
+    "message": "Already expanded."
+  },
+  "ROW_CLICKED": {
+    "message": "Selected the matching item."
+  },
+  "PROJECT_REQUESTED": {
+    "message": "Requested navigation to the project."
+  },
+  "NO_RECEIVER": {
+    "message": "Extension not responding in the new tab."
+  },
+  "typePROJECT": {
+    "message": "Project"
+  },
+  "typeCHAT": {
+    "message": "Chat"
+  },
+  "typeHOME": {
+    "message": "Home"
+  },
+  "typeUNKNOWN": {
+    "message": "Unknown"
+  },
+  "typePENDING": {
+    "message": "Pending"
+  }
+}
