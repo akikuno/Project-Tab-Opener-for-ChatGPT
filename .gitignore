@@ -6,3 +6,12 @@
 /releases/firefox/1.5.0.6/Firefox/fallback.js
 /releases/firefox/1.5.0.6/Firefox/popup.js
 /releases/firefox/1.5.0.6/Firefox/resolve.js
+
+/dist-1.6.0/
+/releases/firefox/1.6.0/dist/
+# build.py copies these scripts from the release root.
+/releases/firefox/1.6.0/Firefox/worker.js
+/releases/firefox/1.6.0/Firefox/click.js
+/releases/firefox/1.6.0/Firefox/fallback.js
+/releases/firefox/1.6.0/Firefox/popup.js
+/releases/firefox/1.6.0/Firefox/resolve.js

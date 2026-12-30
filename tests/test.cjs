@@ -1,4 +1,4 @@
-const version=process.env.PTO_VERSION || '1.5.0.6';
+const version=process.env.PTO_VERSION || '1.6.0';
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 async function run(platform){
   let listener,logs={},opens=[],events={};
