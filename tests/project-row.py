@@ -1,7 +1,7 @@
 """Project rows in the ChatGPT sidebar (structure observed 2026-12-22) with Project Dock controls.
 
 Usage: python tests/project-row.py [path/to/resolve.js]
-Without a path, PTO_VERSION selects the Chrome release (default 1.6.0).
+Without a path, PTO_VERSION selects the Chrome release (default 1.6.1).
 Synthetic names and IDs only; no network.
 """
 from playwright.sync_api import sync_playwright
@@ -9,7 +9,7 @@ from pathlib import Path
 import sys, json, os
 
 root = Path(__file__).resolve().parent.parent
-version = os.environ.get('PTO_VERSION', '1.6.0')
+version = os.environ.get('PTO_VERSION', '1.6.1')
 script = Path(sys.argv[1] if len(sys.argv) > 1 else root / 'releases/chrome' / version / 'resolve.js').read_text(encoding='utf8')
 chrome = os.environ.get('CHROME', r'C:\Program Files\Google\Chrome\Application\chrome.exe')
 

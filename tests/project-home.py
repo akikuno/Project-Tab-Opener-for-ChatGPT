@@ -6,7 +6,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 root = Path(__file__).resolve().parents[1] / "releases"
-version = os.environ.get("PTO_VERSION", "1.6.0")
+version = os.environ.get("PTO_VERSION", "1.6.1")
 chrome = os.environ.get("CHROME", r"C:\Program Files\Google\Chrome\Application\chrome.exe")
 fixture = """<!doctype html><meta charset="utf-8"><title>FigS2 STRING, GENEMANIA</title>
 <style>body{background:black;color:white;font:600 18px system-ui}
@@ -52,6 +52,35 @@ with sync_playwright() as pw:
         page.evaluate("history.pushState({},'','/g/g-p-third/c/xyz')")
         page.locator("h1").click(modifiers=["Control"])
         assert page.evaluate("requests.length===3 && !requests[2].active && requests[2].path==='/g/g-p-third/project'")
+        # A title menu can be block-level inside a narrow, vertically stacked wrapper.
+        page.set_viewport_size(dict(width=1200,height=600))
+        page.evaluate("""()=>{
+          history.pushState({},'','/g/g-p-fourth/c/xyz');
+          document.body.style.zoom='1.3';
+          document.querySelector('header').innerHTML=`
+            <div style="display:flex;align-items:center;overflow:hidden;height:52px;min-width:0">
+              <span style="margin:0 12px;color:deepskyblue">◇</span> ›
+              <div style="display:flex;flex-direction:column;min-width:0;max-width:220px">
+                <div><button style="display:block;height:36px;max-width:100%" aria-haspopup="menu">文章推敲と構成改善 ⌄</button></div>
+              </div>
+            </div><div style="margin-left:auto;flex:none">⋯</div>`;
+        }""")
+        home.wait_for(timeout=3000)
+        for width in (1200,390,1200):
+            page.set_viewport_size(dict(width=width,height=600))
+            page.evaluate("()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))")
+            if os.getenv("PTO_NESTED") and width==1200 and platform=="chrome":
+                page.screenshot(path=os.environ["PTO_NESTED"],clip=dict(x=0,y=0,width=610,height=90))
+            assert home.evaluate("""b=>{
+              const rect=b.getBoundingClientRect(), title=document.querySelector('header button').getBoundingClientRect();
+              const bounds=document.querySelector('header').getBoundingClientRect();
+              return Math.abs((rect.top+rect.bottom-title.top-title.bottom)/2)<2 &&
+                rect.left>=title.right && rect.right<=bounds.right && rect.top>=bounds.top && rect.bottom<=bounds.bottom &&
+                [rect.left+4,rect.right-4].every(x=>[rect.top+5,rect.bottom-5].every(y=>
+                  document.elementFromPoint(x,y)===b.getRootNode().host));
+            }"""), f"Home clipped or wrapped at {width}px"
+        home.click()
+        assert page.evaluate("requests.length===4 && requests[3].path==='/g/g-p-fourth/project'")
         page.close()
         print(platform, "PASS project home")
     browser.close()

@@ -1,4 +1,4 @@
-const version=process.env.PTO_VERSION || '1.6.0';
+const version=process.env.PTO_VERSION || '1.6.1';
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 const origin='https://chatgpt.com', id='g-p-Test_1', project=origin+'/g/'+id+'/project';
 const cases=[
